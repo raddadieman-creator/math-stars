@@ -47,7 +47,7 @@ export default async function Overview({ searchParams }: { searchParams: Promise
       <MeasurePanel rows={measureRows} postOpen={!!postA?.is_open} postId={postA?.id ?? null} />
 
       <div className="flex flex-wrap gap-2">
-        <Link href={`/teacher/report?class=${classId}`} className="btn-star">تقرير الفصل (PDF / Word)</Link>
+        <Link href={`/teacher/report/progress?class=${classId}`} className="btn-star">تقرير الفصل (PDF / Word)</Link>
         <Link href={`/teacher/students/list/${classId}`} className="chip px-4 py-2 font-bold">قائمة الأسماء (PDF / Word)</Link>
         <Link href={`/teacher/awards?class=${classId}`} className="chip px-4 py-2 font-bold">المنجزات والشهادات</Link>
       </div>
